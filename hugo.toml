@@ -10,19 +10,19 @@ enableRobotsTXT = true
 
 [[menus.main]]
   name = "thoughts"
-  url = "/thoughts/"
+  pageRef = "/thoughts"
   weight = 1
 [[menus.main]]
   name = "recipes"
-  url = "/recipes/"
+  pageRef = "/recipes"
   weight = 2
 [[menus.main]]
   name = "photos"
-  url = "/photos/"
+  pageRef = "/photos"
   weight = 3
 [[menus.main]]
   name = "links"
-  url = "/links/"
+  pageRef = "/links"
   weight = 4
 
 [markup.goldmark.renderer]

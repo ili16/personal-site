@@ -12,11 +12,11 @@
 <body>
   <div class="glow" aria-hidden="true"></div>
   <header class="top">
-    <a class="logo" href="/">ilija<span>.</span></a>
+    <a class="logo" href="{{ site.Home.RelPermalink }}">ilija<span>.</span></a>
     <nav>
       {{ $p := . }}
       {{ range site.Menus.main }}
-        <a href="{{ .URL }}"{{ if $p.RelPermalink | hasPrefix .URL }} aria-current="page"{{ end }}>{{ .Name }}</a>
+        <a href="{{ .URL }}"{{ if or ($p.IsMenuCurrent "main" .) ($p.HasMenuCurrent "main" .) }} aria-current="page"{{ end }}>{{ .Name }}</a>
       {{ end }}
     </nav>
   </header>
