@@ -1,0 +1,9 @@
+<div class="albums">
+{{ range . }}
+  {{ $cover := index (.Resources.ByType "image") 0 }}
+  <a class="album" href="{{ .RelPermalink }}">
+    {{ with $cover }}{{ $t := .Fill "640x480 q80" }}<img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy">{{ else }}<div class="ph"></div>{{ end }}
+    <span>{{ .Title }}</span>
+  </a>
+{{ end }}
+</div>

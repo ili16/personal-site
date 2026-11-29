@@ -1,0 +1,21 @@
+{{ define "main" }}
+<section class="hero">
+  <p class="eyebrow">// hello world</p>
+  <h1>{{ site.Params.intro }}</h1>
+  <p class="sub">{{ site.Params.tagline }}</p>
+</section>
+{{ range $s := slice "thoughts" "recipes" }}
+  {{ with site.GetPage (printf "/%s" $s) }}
+  <section>
+    <h2 class="sec"><a href="{{ .RelPermalink }}">{{ $s }} <span>→</span></a></h2>
+    <div class="grid">{{ range first 3 .Pages.ByDate.Reverse }}{{ partial "card.html" . }}{{ end }}</div>
+  </section>
+  {{ end }}
+{{ end }}
+{{ with site.GetPage "/photos" }}
+<section>
+  <h2 class="sec"><a href="{{ .RelPermalink }}">photos <span>→</span></a></h2>
+  {{ partial "albums.html" (first 3 .Pages.ByDate.Reverse) }}
+</section>
+{{ end }}
+{{ end }}

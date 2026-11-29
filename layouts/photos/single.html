@@ -1,0 +1,10 @@
+{{ define "main" }}
+<h1 class="page-title">{{ .Title }}</h1>
+<div class="prose lead">{{ .Content }}</div>
+<div class="gallery">
+{{ range .Resources.ByType "image" }}
+  {{ $t := .Resize "800x q80" }}{{ $f := .Resize "2000x q85" }}
+  <a href="{{ $f.RelPermalink }}"><img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="{{ .Title }}" loading="lazy"></a>
+{{ end }}
+</div>
+{{ end }}

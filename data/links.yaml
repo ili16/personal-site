@@ -1,0 +1,6 @@
+- title: Hugo
+  url: https://gohugo.io
+  note: the thing this site is built with
+- title: Example link
+  url: https://example.com
+  note: replace me in data/links.yaml

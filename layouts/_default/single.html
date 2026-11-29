@@ -1,0 +1,12 @@
+{{ define "main" }}
+<article class="prose">
+  <h1 class="page-title">{{ .Title }}</h1>
+  <p class="meta">
+    <time>{{ .Date.Format "January 2, 2006" }}</time>
+    {{ with .Params.time }} · ⏱ {{ . }}{{ end }}
+    {{ with .Params.serves }} · 🍽 serves {{ . }}{{ end }}
+    · {{ .ReadingTime }} min read
+  </p>
+  {{ .Content }}
+</article>
+{{ end }}

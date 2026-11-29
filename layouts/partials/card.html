@@ -1,0 +1,5 @@
+<a class="card" href="{{ .RelPermalink }}">
+  <time>{{ .Date.Format "Jan 2, 2006" }}</time>
+  <h3>{{ .Title }}</h3>
+  {{ with .Description }}<p>{{ . }}</p>{{ else }}<p>{{ .Summary | plainify | truncate 140 }}</p>{{ end }}
+</a>
