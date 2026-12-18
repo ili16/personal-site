@@ -1,4 +1,5 @@
 <a class="card" href="{{ .RelPermalink }}">
+  {{ with index (.Resources.ByType "image") 0 }}{{ $t := .Fill "640x400 q80" }}<img class="thumb" src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy">{{ end }}
   <time>{{ .Date.Format "Jan 2, 2006" }}</time>
   <h3>{{ .Title }}</h3>
   {{ with .Description }}<p>{{ . }}</p>{{ else }}<p>{{ .Summary | plainify | truncate 140 }}</p>{{ end }}

@@ -12,10 +12,4 @@
   </section>
   {{ end }}
 {{ end }}
-{{ with site.GetPage "/photos" }}
-<section>
-  <h2 class="sec"><a href="{{ .RelPermalink }}">photos <span>→</span></a></h2>
-  {{ partial "albums.html" (first 3 .Pages.ByDate.Reverse) }}
-</section>
-{{ end }}
 {{ end }}
