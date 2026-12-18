@@ -7,6 +7,7 @@
     {{ with .Params.serves }} · 🍽 serves {{ . }}{{ end }}
     · {{ .ReadingTime }} min read
   </p>
+  {{ with index (.Resources.ByType "image") 0 }}{{ $t := .Resize "1200x q82" }}<img class="cover" src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="{{ $.Title }}">{{ end }}
   {{ .Content }}
 </article>
 {{ end }}

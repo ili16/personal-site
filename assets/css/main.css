@@ -37,13 +37,6 @@ nav a:hover,nav a[aria-current]{color:var(--fg);background:var(--card);box-shado
 .prose blockquote{margin:1.5em 0;padding-left:1em;border-left:3px solid var(--a);color:var(--mute)}
 .prose code{font-family:ui-monospace,Menlo,monospace;background:var(--card);padding:.15em .4em;border-radius:6px;font-size:.9em}
 .prose pre{background:var(--card);padding:16px;border-radius:12px;overflow:auto;box-shadow:0 0 0 1px var(--line)}.prose pre code{padding:0;background:none}
-.albums,.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
-.album{position:relative;display:block;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:var(--card);box-shadow:0 0 0 1px var(--line)}
-.album img,.album .ph{width:100%;height:100%;object-fit:cover;transition:.5s}.album .ph{background:var(--grad);opacity:.4}
-.album:hover img{transform:scale(1.07)}
-.album span{position:absolute;inset:auto 0 0;padding:30px 14px 12px;background:linear-gradient(transparent,#000a);color:#fff;font-weight:600}
-.gallery{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));margin-top:2rem}
-.gallery img{width:100%;height:auto;border-radius:12px;display:block;transition:.3s}.gallery a:hover img{transform:scale(1.02);box-shadow:0 12px 40px -12px var(--a)}
 .links{list-style:none;padding:0;margin:2rem 0;display:grid;gap:10px}
 .links a{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:14px 18px;background:var(--card);border-radius:12px;box-shadow:0 0 0 1px var(--line);transition:.2s}
 .links a:hover{box-shadow:0 0 0 1px var(--b);transform:translateX(4px)}
@@ -51,3 +44,5 @@ nav a:hover,nav a[aria-current]{color:var(--fg);background:var(--card);box-shado
 footer{padding-block:60px 40px;color:var(--mute);font:.85rem ui-monospace,Menlo,monospace}footer a:hover{color:var(--fg)}
 @media(max-width:560px){header.top{flex-direction:column;gap:12px}.links em{display:none}}
 @media(prefers-reduced-motion:reduce){*,.glow{animation:none!important;transition:none!important}}
+.card .thumb{display:block;width:calc(100% + 40px);max-width:none;height:auto;margin:-20px -20px 14px;border-radius:14px 14px 0 0}
+.prose img.cover{display:block;width:100%;height:auto;margin:1rem 0 2rem}

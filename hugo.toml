@@ -5,7 +5,7 @@ disableKinds = ["taxonomy"]
 enableRobotsTXT = true
 
 [params]
-  tagline = "thoughts, links, recipes & photos"
+  tagline = "thoughts, links & recipes"
   intro = "Hey, I'm Ilija. This is my corner of the internet."
 
 [[menus.main]]
@@ -17,13 +17,9 @@ enableRobotsTXT = true
   pageRef = "/recipes"
   weight = 2
 [[menus.main]]
-  name = "photos"
-  pageRef = "/photos"
-  weight = 3
-[[menus.main]]
   name = "links"
   pageRef = "/links"
-  weight = 4
+  weight = 3
 
 [markup.goldmark.renderer]
   unsafe = true
