@@ -32,8 +32,6 @@ steps:
   - title: Rest
     do:
       - "Cover and let rise overnight in the fridge, up to 48 hours. In a hurry: 30–40 minutes at room temperature."
-    story: |
-      After the last round of stretching and folding, cover the dough with plastic wrap and let it rise overnight in the fridge. For even better flavour you can keep it there for up to 48 hours. If you prefer a faster method, let the dough rest for 30 to 40 minutes at room temperature instead.
   - title: Shape and final rise
     do:
       - Take the dough out of the fridge at least 2 hours before baking.

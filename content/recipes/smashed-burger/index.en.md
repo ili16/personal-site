@@ -28,10 +28,6 @@ steps:
       - Chop the onion as finely as you can, or grate it.
     photos:
       - { src: step-1.jpg, alt: "Shredded lettuce in a white bowl" }
-    story: |
-      Divide the ground beef into 8 equal parts (85 g each), roll them into balls and put them in the fridge.
-
-      Shred the iceberg lettuce and cut the tomato into 8 thin slices. Tip: turn the tomato so the stem faces sideways before you slice it. Chop the onion as small as possible, ideally by grating it.
   - title: Sauce
     do:
       - Stir the onion together with all the other sauce ingredients.
@@ -50,10 +46,6 @@ steps:
       - { src: step-3.jpg, alt: "Pressing a ball of beef flat in a hot pan" }
       - { src: step-4.jpg, alt: "Patties with a dollop of sauce on top" }
       - { src: step-5.jpg, alt: "Cheese melting on the patties" }
-    story: |
-      Turn up the heat, put the balls of beef in the hot pan (no oil or fat) and press them as flat as you can. Season the top with salt and pepper and add a small dollop of the sauce.
-
-      When the underside is nicely browned, flip the patty. Just before it is done, top it with a slice of cheese. When the other side is done too, stack one patty on another. The cheese more or less glues them together.
   - title: Build the burger
     do:
       - Spread sauce on the bottom bun.
@@ -63,8 +55,6 @@ steps:
       - { src: step-7.jpg, alt: "Laying tomato slices on the lettuce" }
       - { src: step-8.jpg, alt: "The finished burger with fries" }
       - { src: step-9.jpg, alt: "The finished burger on a plate" }
-    story: |
-      Spread some sauce on the bottom bun. Then layer on lettuce, 2 slices of tomato and the double patty. The bun is sturdier and the burger easier to eat when the lettuce and tomato sit under the meat. Put the lid on and you're done.
 source:
   title: Better Than Fast Food! Classic Smash Burger Recipe
   url: https://youtu.be/foD42-73wdI

@@ -50,12 +50,6 @@ steps:
       - Mix everything in a stand mixer with a dough hook on medium for about 2 minutes, then on high for 4 minutes, until the bowl is clean.
       - Divide into 8 pieces of 125 g and shape into balls.
       - Cover on an oiled tray. Rest for 8–48 hours in the fridge (then 1 hour at room temperature) or 2 hours at room temperature.
-    story: |
-      Put all the ingredients in a stand mixer with a dough hook. Mix on medium speed for about 2 minutes, until the dough comes together in a shaggy ball. Turn the speed up to high and mix for another 4 minutes, until the dough cleans the bowl.
-
-      Turn the dough out onto the counter, divide it into 8 even pieces (125 g each) and round them into balls. Place them on a lightly oiled tray and cover or wrap them well so they don't dry out.
-
-      Let the dough rest for 8–48 hours in the fridge or 2 hours at room temperature. The fridge is recommended for extra flavour. When you take the dough out of the fridge, let it stand at room temperature for an hour.
   - title: Marinara
     do:
       - Blend the passata, salt, sugar, basil, oregano and chili flakes until smooth.
@@ -68,12 +62,6 @@ steps:
       - Wet the edge, fold over, press to seal and crimp in a zigzag.
       - Place on baking paper dusted with semolina, cut two slits and brush with egg wash.
       - Bake on a preheated pizza stone at 288 °C for 10 minutes.
-    story: |
-      Dust the counter and a ball of dough with flour and press it flat to push out the air. Roll it out to a circle of about 23 cm. Spread 100 g of ricotta on the lower half and season with a pinch of flaky salt and pepper. Top with 2 slices of fresh mozzarella, 30 g of grated cheese and a generous pinch of Parmesan.
-
-      Wet your fingertips and dab the edge of the dough. Fold the upper half over the lower one and press the edges together firmly to seal, then fold them over in a kind of zigzag.
-
-      Place the calzone on a tray lined with baking paper and dusted with semolina, cut two slits in the top and brush with the egg wash. Bake in a preheated oven at 288 °C on a preheated pizza stone for 10 minutes.
   - title: Pepperoni calzone
     do:
       - Roll a ball of dough out to a 23 cm circle.

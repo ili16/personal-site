@@ -29,14 +29,8 @@ steps:
       - Das Hackfleisch anbraten, dann die Zwiebel zugeben.
       - Ist die Zwiebel glasig, passierte Tomaten und Kidneybohnen zugeben.
       - Mit Salz, Pfeffer, Kreuzkümmel und Chilipulver würzen und kurz weiterbraten.
-    story: |
-      Das Rindfleisch anbraten. Wenn das Hackfleisch anfängt braun zu werden, die Zwiebel hinzugeben. Wenn die Zwiebel glasig ist, die passierten Tomaten und die Kidneybohnen hinzugeben. Die Fleischmasse mit Salz, Pfeffer, Kreuzkümmel und dem Chilipulver würzen und noch kurz weiter braten lassen.
   - title: Alles kombinieren
     do:
       - Fleischmasse auf den Chips verteilen, dann Tomaten und Oliven, zum Schluss den Käse.
       - Ca. 10 Minuten bei 200 °C Ober-/Unterhitze backen, bis der Käse geschmolzen ist.
-    story: |
-      Die Fleischmasse gleichmäßig auf den Tortillachips verteilen. Dann Tomaten und Olivenscheiben ebenfalls darauf verteilen. Abschließend mit Käse bestreuen.
-
-      Bei 200 °C Ober-/Unterhitze in den Ofen und ca. 10 Minuten drin lassen, bis der Käse schön zerschmolzen ist.
 ---

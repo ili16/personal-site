@@ -28,10 +28,6 @@ steps:
       - Zwiebel so fein wie möglich schneiden oder reiben.
     photos:
       - { src: step-1.jpg, alt: "Geschnittener Salat in einer weißen Schüssel" }
-    story: |
-      Das Hackfleisch in 8 gleich große Teile aufteilen (je 85 g) und zu runden Kügelchen formen. Diese dann in den Kühlschrank stellen.
-
-      Den Eisbergsalat klein schneiden und die Tomate in 8 dünne Scheiben schneiden. Tipp: Die Tomate mit dem Strunk zur Seite gedreht schneiden. Die Zwiebel so klein wie möglich schneiden, am besten reiben.
   - title: Sauce
     do:
       - Die Zwiebel mit allen anderen Zutaten für die Sauce verrühren.
@@ -50,10 +46,6 @@ steps:
       - { src: step-3.jpg, alt: "Eine Fleischkugel wird in der heißen Pfanne platt gedrückt" }
       - { src: step-4.jpg, alt: "Patties mit einem Klecks Sauce" }
       - { src: step-5.jpg, alt: "Käse schmilzt auf den Patties" }
-    story: |
-      Die Hitze hochdrehen, die Fleischkügelchen in die heiße Pfanne legen (ohne Öl oder Fett) und dann möglichst platt drücken. Die obere Seite mit Salz und Pfeffer würzen und einen kleinen Klecks der Sauce daraufgeben.
-
-      Ist die Unterseite schön braun, das Patty wenden. Kurz bevor es fertig ist, mit einer Scheibe Käse belegen. Wenn die Unterseite ebenfalls fertig ist, ein Patty auf das andere legen. Der Käse „klebt“ sie dabei sozusagen zusammen.
   - title: Burger belegen
     do:
       - Das untere Brötchen mit Sauce bestreichen.
@@ -63,8 +55,6 @@ steps:
       - { src: step-7.jpg, alt: "Tomatenscheiben kommen auf den Salat" }
       - { src: step-8.jpg, alt: "Der fertige Burger mit Pommes" }
       - { src: step-9.jpg, alt: "Der fertige Burger auf einem Teller" }
-    story: |
-      Das untere Brötchen mit etwas Sauce bestreichen. Anschließend mit Salat, 2 Tomatenscheiben und dem Doppel-Patty belegen. Das Brötchen ist stabiler und lässt sich besser essen, wenn der Salat und die Tomaten unter dem Fleisch liegen. Anschließend den Deckel auf den Burger legen und fertig.
 source:
   title: Better Than Fast Food! Classic Smash Burger Recipe
   url: https://youtu.be/foD42-73wdI

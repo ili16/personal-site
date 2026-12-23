@@ -32,8 +32,6 @@ steps:
   - title: Teig ruhen lassen
     do:
       - "Abgedeckt über Nacht, bis zu 48 Stunden, im Kühlschrank gehen lassen. Wenn es schnell gehen soll: 30–40 Minuten bei Raumtemperatur."
-    story: |
-      Nach der letzten Dehn- und Faltrunde den Teig mit Plastikfolie abdecken und über Nacht im Kühlschrank gehen lassen. Für noch bessere Geschmacksentwicklung kann der Teig bis zu 48 Stunden im Kühlschrank aufbewahrt werden. Wenn du eine schnellere Methode bevorzugst, lasse den Teig stattdessen 30 bis 40 Minuten bei Raumtemperatur ruhen.
   - title: Formen und final gehen lassen
     do:
       - Den Teig mindestens 2 Stunden vor dem Backen aus dem Kühlschrank nehmen.

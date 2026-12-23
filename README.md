@@ -24,19 +24,16 @@ ingredients:
       - { name: "salt" }
 steps:
   - title: Toast the buns
-    do:                    # short steps, shown on the card
+    do:                    # short steps
       - Toast the buns in butter until golden brown.
-    story: |               # optional long version, shown in the story
-      The longer text, in Markdown.
-    photos:                # optional, shown in the story
+    photos:                # optional, small photos under the step
       - { src: buns.jpg, alt: "Toasted buns" }
 notes:                     # optional tips
   - The dough freezes well.
 source: { title: Original recipe, url: https://example.com }  # optional
 ---
-Optional introduction in Markdown, shown at the top of the story.
+Optional introduction in Markdown, shown above the card.
 ```
 
 - `cover.jpg` is the main photo.
-- Add `#card` or `#story` to a recipe link to open that view.
 - Phone photos can contain the place they were taken. Remove it before committing, for example with `exiftool -all= -tagsfromfile @ -Orientation photo.jpg`.

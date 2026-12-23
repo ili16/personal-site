@@ -23,19 +23,11 @@ steps:
   - title: Wash the rice
     do:
       - Rinse the rice in fresh water until the water runs clear.
-    story: |
-      Wash the starch off the rice. Put the rice in a bowl of water and wash it thoroughly. Then tip it into a sieve and repeat with fresh water until the water no longer turns cloudy. This step matters, because otherwise the rice easily turns mushy.
   - title: Prep
     do:
       - Finely chop the onion and garlic.
       - Chop the carrot, pepper and chilies and mix with the peas and spices.
       - Purée the tomatoes.
-    story: |
-      Finely chop the onion and garlic, put them in a small bowl and set aside.
-
-      Chop the carrot, bell pepper and chilies and put them in a bowl. Add the peas and the spices to the same bowl.
-
-      Purée the tomatoes.
   - title: Fry the onion and garlic
     do:
       - Fry the onion and garlic in olive oil over medium heat for about 2 minutes.
@@ -48,8 +40,6 @@ steps:
   - title: Cook the rice
     do:
       - Add the tomatoes and stock, bring to a boil, then simmer over low heat for about 15 minutes, until the liquid is gone.
-    story: |
-      Pour the puréed tomatoes and the vegetable stock into the pot, bring it briefly to a boil, then simmer over low heat for about 15 minutes, until the rice is done and all of the liquid has evaporated.
   - title: Rest
     do:
       - Take off the heat, rest for about 4 minutes and fluff with a fork if needed.

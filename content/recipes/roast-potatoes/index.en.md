@@ -25,17 +25,11 @@ steps:
     do:
       - Meanwhile, fry the rosemary and garlic in the oil for 2–3 minutes, until the garlic starts to brown.
       - Strain the oil into a small bowl. Keep the garlic and rosemary.
-    story: |
-      While the potatoes are still boiling, add the rosemary and garlic to the pan with the olive oil. As soon as the garlic starts to brown (about 2–3 minutes), pour the oil with the garlic and rosemary through a sieve into a small bowl.
   - title: Roast
     do:
       - Drain the potatoes and let them steam off for 30 seconds in the pot.
       - Add the oil, salt and pepper and shake until the edges are a little mushy.
       - Roast on a tray for 20 minutes, turn, then roast for about 30 more minutes, until nicely browned.
-    story: |
-      Pour away the water and let the potatoes steam off in the pot for about 30 seconds. Then add the oil (without the garlic and rosemary), season with salt and pepper and shake it all up. It's fine for the potatoes to get a bit mushy at the edges.
-
-      Tip the potatoes onto a tray and slide it into the oven. Turn them once after 20 minutes, then leave them in for about another 30 minutes, until they are nicely browned.
   - title: Season
     do:
       - Toss the potatoes with the garlic and rosemary in a bowl and serve.

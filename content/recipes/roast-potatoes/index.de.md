@@ -25,17 +25,11 @@ steps:
     do:
       - Währenddessen Rosmarin und Knoblauch 2–3 Minuten im Öl braten, bis der Knoblauch braun zu werden beginnt.
       - Das Öl durch ein Sieb in eine kleine Schüssel gießen. Knoblauch und Rosmarin aufheben.
-    story: |
-      Während die Kartoffelstücke noch kochen, Rosmarin und Knoblauch in die Pfanne mit dem Olivenöl geben. Sobald der Knoblauch anfängt braun zu werden (ca. 2–3 Minuten), das Olivenöl mit dem Knoblauch und Rosmarin durch ein Sieb in eine kleine Schüssel füllen.
   - title: Kartoffeln rösten
     do:
       - Kartoffeln abgießen und ca. 30 Sekunden im Topf ausdampfen lassen.
       - Öl, Salz und Pfeffer zugeben und schütteln, bis die Ränder etwas matschig sind.
       - Auf dem Blech 20 Minuten rösten, wenden und weitere ca. 30 Minuten rösten, bis sie schön braun sind.
-    story: |
-      Das Wasser wegschütten und die Kartoffelstücke ca. 30 Sekunden im Topf ausdampfen lassen. Anschließend das Öl (ohne Knoblauch und Rosmarin) dazugeben, mit Salz und Pfeffer würzen und durchschütteln. Die Kartoffeln können dabei ruhig etwas „matschig“ an den Rändern werden.
-
-      Anschließend die Kartoffeln auf ein Backblech geben und in den Ofen schieben. Nach 20 Minuten einmal wenden und anschließend für weitere ca. 30 Minuten im Ofen lassen, bis sie schön braun sind.
   - title: Kartoffeln würzen
     do:
       - Die Kartoffeln in einer Schüssel mit Knoblauch und Rosmarin vermischen und servieren.

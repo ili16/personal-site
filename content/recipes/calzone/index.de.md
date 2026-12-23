@@ -50,12 +50,6 @@ steps:
       - Alles in der Küchenmaschine mit Knethaken etwa 2 Minuten auf mittlerer, dann 4 Minuten auf hoher Stufe kneten, bis die Schüssel sauber ist.
       - In 8 Stücke à 125 g teilen und zu Kugeln formen.
       - "Abgedeckt auf einem geölten Blech ruhen lassen: 8–48 Stunden im Kühlschrank (danach 1 Stunde bei Raumtemperatur) oder 2 Stunden bei Raumtemperatur."
-    story: |
-      Alle Zutaten in eine Küchenmaschine mit Knethaken geben. Bei mittlerer Geschwindigkeit etwa 2 Minuten mischen, bis der Teig zu einer flockigen Kugel zusammenkommt. Die Geschwindigkeit auf hoch stellen und weitere 4 Minuten kneten, bis der Teig die Schüssel reinigt.
-
-      Den Teig auf die Arbeitsfläche geben, in 8 gleichmäßige Stücke (je 125 g) teilen und zu Kugeln formen. Auf ein leicht geöltes Backblech legen und abdecken oder gut einwickeln, damit sie nicht austrocknen.
-
-      Den Teig entweder 8–48 Stunden im Kühlschrank ruhen lassen oder 2 Stunden bei Raumtemperatur. Empfohlen ist der Kühlschrank, für zusätzlichen Teiggeschmack. Danach den Teig eine Stunde bei Raumtemperatur stehen lassen.
   - title: Marinara
     do:
       - Passierte Tomaten, Salz, Zucker, Basilikum, Oregano und Chiliflocken mit dem Stabmixer glatt mixen.
@@ -68,12 +62,6 @@ steps:
       - Rand befeuchten, zuklappen, gut andrücken und im Zickzack falten.
       - Auf Backpapier mit Semolina legen, zwei Schlitze schneiden und mit Eistreiche bestreichen.
       - Auf dem vorgeheizten Pizzastein bei 288 °C 10 Minuten backen.
-    story: |
-      Die Arbeitsfläche und eine Teigkugel mit Mehl bestäuben und die Kugel platt drücken, um die Luft herauszudrücken. Zu einem etwa 23 cm großen Kreis ausrollen. 100 g Ricotta auf die untere Hälfte geben und mit einer Prise flockigem Salz und Pfeffer würzen. Darüber 2 Scheiben frischen Mozzarella, 30 g geriebenen Käse und eine großzügige Prise Parmesan geben.
-
-      Die Fingerspitzen mit Wasser befeuchten und den Rand des Teigs eintupfen. Die obere Hälfte über die untere falten und die Ränder gut zusammendrücken, um sie zu versiegeln. Dann die Ränder in einer Art Zickzack falten.
-
-      Die Calzone auf ein mit Backpapier und Semolina bestreutes Backblech legen, zwei Schlitze in die Oberseite schneiden und mit der Eistreiche bestreichen. In einem vorgeheizten Ofen bei 288 °C auf einem vorgeheizten Pizzastein 10 Minuten backen.
   - title: Pepperoni-Calzone
     do:
       - Eine Teigkugel zu einem 23 cm großen Kreis ausrollen.
