@@ -11,9 +11,6 @@ onlyIn: auf {{ .Lang }}
 notFound: Diese Seite gibt es nicht
 notFoundText: Vielleicht ist die Adresse vertippt oder die Seite ist umgezogen.
 goHome: Zur Startseite
-view: Rezeptansicht
-card: Karte
-story: Story
 ingredients: Zutaten
 notes: Gut zu wissen
 source: Original-Rezept

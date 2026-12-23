@@ -8,15 +8,9 @@
   {{ if .IsTranslated }}{{ range .AllTranslations }}
   <link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">
   {{ end }}{{ end }}
-  {{/* Runs before the first paint so a saved theme or recipe view never flashes. */}}
+  {{/* Runs before the first paint so a saved theme never flashes. */}}
   <script>
-    (function(d){try{
-      var t=localStorage.getItem('theme');if(t==='light'||t==='dark')d.theme=t;
-    }catch(e){}
-    var v=location.hash.slice(1);
-    if(v!=='card'&&v!=='story'){v='card';try{if(localStorage.getItem('recipe-view')==='story')v='story'}catch(e){}}
-    d.view=v;
-    })(document.documentElement.dataset)
+    try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}
   </script>
   {{ $css := resources.Get "css/main.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $css.RelPermalink }}">

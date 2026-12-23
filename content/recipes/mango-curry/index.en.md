@@ -19,18 +19,12 @@ steps:
   - title: Aromatics
     do:
       - Sauté the onion, garlic and ginger in coconut oil over medium heat for 3 minutes.
-    story: |
-      Heat the coconut oil in a large pan over medium heat. Add the onion, garlic and ginger and sauté for 3 minutes, until the onion is translucent.
   - title: Blend the sauce
     do:
       - Blend with the curry powder, salt, pepper, 1 cup of the mango and the coconut milk until smooth.
-    story: |
-      Put the onions in the blender, then add the curry powder, salt, pepper, 1 cup of the ripe mango and the coconut milk. Blend on high until the mixture is smooth.
   - title: Cook the chicken
     do:
       - Return the sauce to the pan with the chicken and ½ cup of water. Cover and cook for 15 minutes, stirring now and then.
-    story: |
-      Pour the sauce back into the pan, then add the chicken and ½ cup of water and stir. Cover the pan and cook for 15 minutes, stirring a few times. Lower the heat if the sauce starts to stick to the bottom of the pan.
   - title: Finish
     do:
       - When the chicken is cooked through, add the remaining mango and serve.

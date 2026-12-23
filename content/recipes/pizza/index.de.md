@@ -21,22 +21,12 @@ steps:
       - Unter einem feuchten Tuch mindestens 30 Minuten gehen lassen.
       - In 3 Stücke teilen, kurz kneten und zu Kugeln formen. In drei kleinen Schüsseln mindestens 60 Minuten gehen lassen.
       - Mit der Hand zu runden Böden formen, ohne Nudelholz.
-    story: |
-      Alle Zutaten bis auf das Mehl in eine Schüssel füllen und leicht umrühren. Dann das Mehl dazuschütten und ca. 5 Minuten mit einem Handrührgerät (Knethaken) verkneten. Anschließend noch einmal ca. 10 Minuten per Hand kneten.
-
-      Den Teig in einer mit einem feuchten Tuch abgedeckten Schüssel für mindestens 30 Minuten gehen lassen. Anschließend in 3 gleich große Stücke teilen, noch einmal kurz kneten und zu einer Kugel formen. Diese dann in drei kleine Schüsseln füllen und noch einmal mindestens 60 Minuten gehen lassen.
-
-      Abschließend aus den Kugeln mit der Hand runde Pizzaböden formen (nicht mit dem Nudelholz!) und nach Belieben belegen.
   - title: Belag
     do:
       - Nach Belieben belegen, aber nicht zu dick.
-    story: |
-      Die Pizza kann belegt werden, wie man will. Es lohnt sich, hochwertige Zutaten zu verwenden. Außerdem gilt: Weniger ist mehr. Nicht zu dick belegen!
   - title: Backen
     do:
       - Ofen so heiß wie möglich vorheizen. Bei 300 °C Umluft auf dem Pizzastein ca. 6–8 Minuten backen.
-    story: |
-      Hier gilt: Je heißer, desto besser. Im vorgeheizten Ofen bei 300 °C Umluft und auf einem Pizzastein braucht die Pizza ca. 6–8 Minuten. Weder der Pizzastein noch die 300 °C sind unbedingt nötig, aber für das optimale Ergebnis sollte der Ofen so heiß wie nur irgendwie möglich sein.
 notes:
   - Für einen besonders guten Teig kann er bereits am Vortag zubereitet werden und über Nacht im Kühlschrank gehen. In diesem Fall sollte die Hefemenge halbiert werden.
   - Es ist enorm wichtig, den Teig lange genug zu kneten. Hier darf man auf keinen Fall faul sein.

@@ -29,14 +29,8 @@ steps:
       - Brown the beef, then add the onion.
       - When the onion is translucent, add the passata and kidney beans.
       - Season with salt, pepper, cumin and chili powder and fry a little longer.
-    story: |
-      Fry the beef. When it starts to brown, add the onion. When the onion is translucent, add the passata and the kidney beans. Season with salt, pepper, cumin and chili powder and let it fry a little longer.
   - title: Bring it together
     do:
       - Spread the meat over the chips, then the tomatoes and olives, then the cheese.
       - Bake at 200 °C (top and bottom heat) for about 10 minutes, until the cheese has melted.
-    story: |
-      Spread the meat evenly over the tortilla chips. Then scatter the tomatoes and olives over it, and finish with the cheese.
-
-      Bake at 200 °C top and bottom heat for about 10 minutes, until the cheese has melted nicely.
 ---

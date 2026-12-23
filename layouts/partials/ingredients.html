@@ -2,7 +2,7 @@
   {{ with .group }}<h3>{{ . }}</h3>{{ end }}
   <ul class="ingredients">
     {{ range .items }}
-    <li>{{ if $.tick }}<label><input type="checkbox">{{ end }}<span class="amount">{{ .amount }}</span> <span>{{ .name }}</span>{{ if $.tick }}</label>{{ end }}</li>
+    <li><label><input type="checkbox"><span class="amount">{{ .amount }}</span> <span>{{ .name }}</span></label></li>
     {{ end }}
   </ul>
 {{ end }}

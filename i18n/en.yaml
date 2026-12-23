@@ -11,9 +11,6 @@ onlyIn: in {{ .Lang }}
 notFound: This page doesn't exist
 notFoundText: The address may be mistyped, or the page has moved.
 goHome: Go to the start page
-view: Recipe view
-card: Card
-story: Story
 ingredients: Ingredients
 notes: Good to know
 source: Original recipe

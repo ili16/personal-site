@@ -1,62 +1,35 @@
 {{ define "main" }}
-{{ $cover := partial "cover.html" . }}
 <article class="recipe">
-  <header class="recipe-head">
-    <h1 class="page-title">{{ .Title }}</h1>
-    {{ with .Description }}<p class="sub">{{ . }}</p>{{ end }}
-    <div class="recipe-bar">
-      <p class="facts">{{ with .Params.yields }}<span>{{ . }}</span>{{ end }}{{ with .Params.time }}<span>{{ . }}</span>{{ end }}</p>
-      <div class="views" role="group" aria-label="{{ T "view" }}">
-        <button type="button" data-view-set="card">{{ T "card" }}</button>
-        <button type="button" data-view-set="story">{{ T "story" }}</button>
-      </div>
-    </div>
-  </header>
+  <h1 class="page-title">{{ .Title }}</h1>
+  {{ with .Description }}<p class="sub">{{ . }}</p>{{ end }}
+  <p class="facts">{{ with .Params.yields }}<span>{{ . }}</span>{{ end }}{{ with .Params.time }}<span>{{ . }}</span>{{ end }}</p>
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
 
-  {{/* Card: everything needed to cook it, nothing else. Ingredients and steps can be ticked off. */}}
-  <section class="recipe-card" aria-label="{{ T "card" }}">
+  <div class="recipe-card">
+    {{ with partial "cover.html" . }}{{ $t := .Fill "1760x800 q82" }}<img class="card-cover" src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="{{ $.Title }}">{{ end }}
     <div class="card-ingredients">
       <h2>{{ T "ingredients" }}</h2>
-      {{ partial "ingredients.html" (dict "Params" .Params "tick" true) }}
+      {{ partial "ingredients.html" . }}
     </div>
     <div class="card-steps">
       {{ range .Params.steps }}
       <h2>{{ .title }}</h2>
       <ol>{{ range .do }}<li><label><input type="checkbox"><span>{{ . | markdownify }}</span></label></li>{{ end }}</ol>
-      {{ end }}
-      {{ partial "recipe-extras.html" . }}
-      <p class="card-actions"><button type="button" data-reset>{{ T "reset" }}</button><button type="button" data-print>{{ T "print" }}</button></p>
-    </div>
-  </section>
-
-  {{/* Story: the long version with photos. A step without its own story shows its short steps. */}}
-  <section class="recipe-story" aria-label="{{ T "story" }}">
-    {{ with $cover }}{{ $t := .Resize "1600x q82" }}{{ if lt .Width 1600 }}{{ $t = .Resize (printf "%dx q82" .Width) }}{{ end }}
-    <img class="story-cover" src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="{{ $.Title }}">{{ end }}
-    {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
-    {{ if .Params.ingredients }}
-    <details class="story-ingredients"><summary>{{ T "ingredients" }}</summary><div>{{ partial "ingredients.html" (dict "Params" .Params "tick" false) }}</div></details>
-    {{ end }}
-    {{ range .Params.steps }}
-    <section class="chapter">
-      <div class="prose">
-        <h2>{{ .title }}</h2>
-        {{ with .story }}{{ . | $.RenderString (dict "display" "block") }}{{ else }}{{ if eq (len .do) 1 }}<p>{{ index .do 0 | markdownify }}</p>{{ else }}<ul>{{ range .do }}<li>{{ . | markdownify }}</li>{{ end }}</ul>{{ end }}{{ end }}
-      </div>
       {{ with .photos }}
-      <div class="photos" data-count="{{ len . }}">
+      <div class="photos">
         {{ range . }}
           {{ $img := $.Resources.GetMatch .src }}
           {{ if not $img }}{{ errorf "%s: photo %q not found next to the recipe" $.File.Path .src }}{{ else }}
-          {{ $w := math.Min 1400 $img.Width | int }}{{ $t := $img.Resize (printf "%dx q82" $w) }}
-          <img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="{{ .alt }}" loading="lazy">
+          {{ $t := $img.Fill "480x320 q80" }}{{ $full := $img.Resize (printf "%dx q82" (math.Min 1600 $img.Width | int)) }}
+          <a href="{{ $full.RelPermalink }}"><img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="{{ .alt }}" loading="lazy"></a>
           {{ end }}
         {{ end }}
       </div>
       {{ end }}
-    </section>
-    {{ end }}
-    <div class="prose">{{ partial "recipe-extras.html" . }}</div>
-  </section>
+      {{ end }}
+      {{ partial "recipe-extras.html" . }}
+      <p class="card-actions"><button type="button" data-reset>{{ T "reset" }}</button><button type="button" data-print>{{ T "print" }}</button></p>
+    </div>
+  </div>
 </article>
 {{ end }}
