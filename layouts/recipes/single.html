@@ -41,7 +41,7 @@
     <section class="chapter">
       <div class="prose">
         <h2>{{ .title }}</h2>
-        {{ with .story }}{{ . | $.RenderString (dict "display" "block") }}{{ else if eq (len .do) 1 }}<p>{{ index .do 0 | markdownify }}</p>{{ else }}<ul>{{ range .do }}<li>{{ . | markdownify }}</li>{{ end }}</ul>{{ end }}
+        {{ with .story }}{{ . | $.RenderString (dict "display" "block") }}{{ else }}{{ if eq (len .do) 1 }}<p>{{ index .do 0 | markdownify }}</p>{{ else }}<ul>{{ range .do }}<li>{{ . | markdownify }}</li>{{ end }}</ul>{{ end }}{{ end }}
       </div>
       {{ with .photos }}
       <div class="photos" data-count="{{ len . }}">
