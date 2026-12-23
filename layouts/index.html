@@ -1,15 +1,19 @@
 {{ define "main" }}
 <section class="hero">
-  <p class="eyebrow">{{ T "hello" }}</p>
-  <h1>{{ site.Params.intro }}</h1>
-  <p class="sub">{{ site.Params.tagline }}</p>
+  <h1>{{ site.Params.headline }}</h1>
 </section>
+{{ with .Content }}
+<section>
+  <h2 class="sec">{{ T "about" }}</h2>
+  <div class="prose about">{{ . }}</div>
+</section>
+{{ end }}
 {{ range $s := slice "thoughts" "recipes" }}
-  {{ with site.GetPage (printf "/%s" $s) }}
+  {{ with site.GetPage (printf "/%s" $s) }}{{ if partial "pages.html" . }}
   <section>
     <h2 class="sec"><a href="{{ .RelPermalink }}">{{ T $s }} <span>→</span></a></h2>
     <div class="grid">{{ range first 3 (partial "pages.html" .) }}{{ partial "card.html" . }}{{ end }}</div>
   </section>
-  {{ end }}
+  {{ end }}{{ end }}
 {{ end }}
 {{ end }}

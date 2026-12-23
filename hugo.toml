@@ -10,16 +10,14 @@ defaultContentLanguage = "en"
   label = "English"
   weight = 1
   [languages.en.params]
-    tagline = "thoughts, links & recipes"
-    intro = "Hey, I'm Ilija. This is my corner of the internet."
+    headline = "Teams, platforms and good food."
 
 [languages.de]
   locale = "de"
   label = "Deutsch"
   weight = 2
   [languages.de.params]
-    tagline = "Gedanken, Links & Rezepte"
-    intro = "Hey, ich bin Ilija. Das ist meine Ecke im Internet."
+    headline = "Teams, Plattformen und gutes Essen."
 
 [params]
   # order of the groups on the recipes page; names are in i18n/

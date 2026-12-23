@@ -1,7 +1,7 @@
 thoughts: thoughts
 recipes: recipes
 links: links
-hello: "// hello world"
+about: about me
 skip: Skip to content
 switchTheme: Switch between light and dark
 minRead: "{{ .Count }} min read"

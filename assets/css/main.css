@@ -18,10 +18,9 @@ header.top{display:flex;justify-content:space-between;align-items:center;padding
 nav{display:flex;gap:6px}
 nav a{padding:6px 12px;border-radius:99px;color:var(--mute);font-size:.9rem;transition:.2s}
 nav a:hover,nav a[aria-current]{color:var(--fg);background:var(--card);box-shadow:0 0 0 1px var(--line)}
-.hero{padding:9vh 0 7vh}
-.eyebrow{font-family:ui-monospace,Menlo,monospace;color:var(--b);margin:0}
+.hero{padding:9vh 0 7vh}.hero+section .sec{margin-top:0}
 .hero h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.08;margin:.3em 0;letter-spacing:-.03em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.sub{color:var(--mute);font-size:1.2rem;margin:0}
+.about{font-size:1.15rem}.about p{margin:0 0 1em}
 .page-title{font-size:clamp(2rem,5vw,3rem);letter-spacing:-.03em;margin:.5em 0 .3em}
 .sec{font-family:ui-monospace,Menlo,monospace;font-size:1rem;font-weight:500;color:var(--mute);margin:3.2rem 0 1rem;text-transform:lowercase}
 .sec a:hover{color:var(--fg)}.sec span{display:inline-block;transition:.2s}.sec a:hover span{transform:translateX(5px)}
