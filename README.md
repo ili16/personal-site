@@ -37,3 +37,7 @@ Optional introduction in Markdown, shown above the card.
 
 - `cover.jpg` is the main photo.
 - Phone photos can contain the place they were taken. Remove it before committing, for example with `exiftool -all= -tagsfromfile @ -Orientation photo.jpg`.
+
+## Search
+
+The search in the header (or the `/` key) covers recipe names, ingredients, steps and posts. Its index is generated on every build, one per language, so new pages are included automatically.

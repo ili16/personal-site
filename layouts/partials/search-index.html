@@ -1,0 +1,28 @@
+{{- /* Builds the search index for the current language: every published recipe and post, regenerated on each build. */ -}}
+{{ $entries := slice }}
+{{ range $section := slice "recipes" "thoughts" }}
+  {{ with site.GetPage (printf "/%s" $section) }}
+    {{ range partial "pages.html" . }}
+      {{ $lines := slice }}
+      {{ with .Description }}{{ $lines = $lines | append . }}{{ end }}
+      {{ $ingredients := slice }}
+      {{ range .Params.ingredients }}
+        {{ with .group }}{{ $ingredients = $ingredients | append . }}{{ end }}
+        {{ range .items }}{{ $ingredients = $ingredients | append .name }}{{ end }}
+      {{ end }}
+      {{ range .Params.steps }}{{ $lines = $lines | append .title }}{{ range .do }}{{ $lines = $lines | append . }}{{ end }}{{ end }}
+      {{ range .Params.notes }}{{ $lines = $lines | append . }}{{ end }}
+      {{ $kind := T $section }}
+      {{ with .Params.category }}{{ $kind = T (printf "cat-%s" .) }}{{ end }}
+      {{ $entries = $entries | append (dict
+        "title" .Title
+        "url" .RelPermalink
+        "kind" $kind
+        "ingredients" (delimit $ingredients ", ")
+        "text" (printf "%s %s" (delimit $lines " ") .Plain | strings.TrimSpace)
+      ) }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ $index := resources.FromString (printf "search/%s.json" site.Language.Lang) ($entries | jsonify) | fingerprint }}
+{{ return $index }}
