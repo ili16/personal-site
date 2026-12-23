@@ -2,6 +2,6 @@
 <h1 class="page-title">{{ .Title }}</h1>
 {{ with .Content }}<div class="prose lead">{{ . }}</div>{{ end }}
 <div class="grid">
-  {{ range .Pages.ByDate.Reverse }}{{ partial "card.html" . }}{{ end }}
+  {{ range partial "pages.html" . }}{{ partial "card.html" . }}{{ end }}
 </div>
 {{ end }}

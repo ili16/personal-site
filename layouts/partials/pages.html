@@ -1,0 +1,4 @@
+{{- /* Newest-first pages of a section, filled up with pages that only exist in the other language. */ -}}
+{{ $pages := .RegularPages }}
+{{ range .Translations }}{{ $pages = $pages | lang.Merge .RegularPages }}{{ end }}
+{{ return $pages.ByDate.Reverse }}

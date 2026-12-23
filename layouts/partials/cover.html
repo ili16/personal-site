@@ -1,0 +1,10 @@
+{{- /* The page's main photo: cover.*, or the first image that isn't used in a recipe step. */ -}}
+{{ $img := .Resources.GetMatch "cover.*" }}
+{{ if not $img }}
+  {{ $used := slice }}
+  {{ range .Params.steps }}{{ range .photos }}{{ $used = $used | append .src }}{{ end }}{{ end }}
+  {{ range .Resources.ByType "image" }}
+    {{ if and (not $img) (not (in $used .Name)) }}{{ $img = . }}{{ end }}
+  {{ end }}
+{{ end }}
+{{ return $img }}

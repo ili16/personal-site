@@ -1,0 +1,25 @@
+{{ define "main" }}
+<h1 class="page-title">{{ .Title }}</h1>
+{{ with .Content }}<div class="prose lead">{{ . }}</div>{{ end }}
+{{ $pages := partial "pages.html" . }}
+{{ $cats := site.Params.recipeCategories }}
+{{ range $cat := $cats | append "other" }}
+  {{ $group := slice }}
+  {{ range $pages }}
+    {{ if or (eq .Params.category $cat) (and (eq $cat "other") (not (in $cats .Params.category))) }}{{ $group = $group | append . }}{{ end }}
+  {{ end }}
+  {{ with $group }}
+  <section class="shelf">
+    <h2>{{ T (printf "cat-%s" $cat) }}</h2>
+    <ul>
+      {{ range sort . "Title" }}
+      <li><a href="{{ .RelPermalink }}"{{ if ne .Language.Lang site.Language.Lang }} hreflang="{{ .Language.Locale }}"{{ end }}>
+        <span><b>{{ .Title }}</b>{{ with .Params.yields }}<small>{{ . }}</small>{{ end }}</span>
+        {{ with partial "cover.html" . }}{{ $t := .Fill "160x160 q80" }}<img src="{{ $t.RelPermalink }}" width="64" height="64" alt="" loading="lazy">{{ end }}
+      </a></li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+{{ end }}
+{{ end }}

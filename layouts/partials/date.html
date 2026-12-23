@@ -1,0 +1,2 @@
+{{- $label := .Date | time.Format ":date_long" -}}
+<time datetime="{{ .Date.Format "2006-01-02" }}">{{ $label }}</time>

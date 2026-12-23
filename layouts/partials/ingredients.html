@@ -1,0 +1,8 @@
+{{ range .Params.ingredients }}
+  {{ with .group }}<h3>{{ . }}</h3>{{ end }}
+  <ul class="ingredients">
+    {{ range .items }}
+    <li>{{ if $.tick }}<label><input type="checkbox">{{ end }}<span class="amount">{{ .amount }}</span> <span>{{ .name }}</span>{{ if $.tick }}</label>{{ end }}</li>
+    {{ end }}
+  </ul>
+{{ end }}

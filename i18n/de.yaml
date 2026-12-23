@@ -1,0 +1,29 @@
+thoughts: gedanken
+recipes: rezepte
+links: links
+hello: "// hallo welt"
+skip: Zum Inhalt springen
+switchTheme: Zwischen hell und dunkel wechseln
+minRead: "{{ .Count }} Min. Lesezeit"
+builtWith: gebaut mit Hugo
+backToTop: nach oben ↑
+onlyIn: auf {{ .Lang }}
+notFound: Diese Seite gibt es nicht
+notFoundText: Vielleicht ist die Adresse vertippt oder die Seite ist umgezogen.
+goHome: Zur Startseite
+view: Rezeptansicht
+card: Karte
+story: Story
+ingredients: Zutaten
+notes: Gut zu wissen
+source: Original-Rezept
+aiNote: Mit ChatGPT geschrieben
+print: Drucken
+reset: Häkchen löschen
+cat-mains: Hauptgerichte
+cat-fast-food: Fast Food
+cat-pizza: Pizza
+cat-bread: Brot
+cat-sides: Beilagen
+cat-sweet: Süßes
+cat-other: Mehr

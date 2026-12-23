@@ -5,22 +5,45 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
   <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.tagline }}{{ end }}">
+  {{ if .IsTranslated }}{{ range .AllTranslations }}
+  <link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">
+  {{ end }}{{ end }}
+  {{/* Runs before the first paint so a saved theme or recipe view never flashes. */}}
+  <script>
+    (function(d){try{
+      var t=localStorage.getItem('theme');if(t==='light'||t==='dark')d.theme=t;
+    }catch(e){}
+    var v=location.hash.slice(1);
+    if(v!=='card'&&v!=='story'){v='card';try{if(localStorage.getItem('recipe-view')==='story')v='story'}catch(e){}}
+    d.view=v;
+    })(document.documentElement.dataset)
+  </script>
   {{ $css := resources.Get "css/main.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+  {{ $js := resources.Get "js/main.js" | minify | fingerprint }}
+  <script defer src="{{ $js.RelPermalink }}"></script>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%237c5cff'/><text x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='monospace'>i</text></svg>">
 </head>
 <body>
+  <a class="skip" href="#main">{{ T "skip" }}</a>
   <div class="glow" aria-hidden="true"></div>
   <header class="top">
     <a class="logo" href="{{ site.Home.RelPermalink }}">ilija<span>.</span></a>
     <nav>
       {{ $p := . }}
       {{ range site.Menus.main }}
-        <a href="{{ .URL }}"{{ if or ($p.IsMenuCurrent "main" .) ($p.HasMenuCurrent "main" .) }} aria-current="page"{{ end }}>{{ .Name }}</a>
+        <a href="{{ .URL }}"{{ if or ($p.IsMenuCurrent "main" .) ($p.HasMenuCurrent "main" .) }} aria-current="page"{{ end }}>{{ T .Identifier }}</a>
       {{ end }}
     </nav>
+    <div class="tools">
+      {{ partial "lang-switch.html" . }}
+      <button class="theme" type="button" data-theme-toggle aria-label="{{ T "switchTheme" }}" title="{{ T "switchTheme" }}">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg>
+      </button>
+    </div>
   </header>
-  <main>{{ block "main" . }}{{ end }}</main>
-  <footer>© {{ now.Year }} · built with Hugo · <a href="#top" onclick="scrollTo({top:0,behavior:'smooth'});return false">back to top ↑</a></footer>
+  <main id="main">{{ block "main" . }}{{ end }}</main>
+  <footer>© {{ now.Year }} · {{ T "builtWith" }} · <a href="#top" onclick="scrollTo({top:0,behavior:'smooth'});return false">{{ T "backToTop" }}</a></footer>
 </body>
 </html>

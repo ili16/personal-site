@@ -1,0 +1,5 @@
+{{ with .Params.notes }}
+<aside class="notes"><h3>{{ T "notes" }}</h3><ul>{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul></aside>
+{{ end }}
+{{ with .Params.source }}<p class="source">{{ T "source" }}: <a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a></p>{{ end }}
+{{ if .Params.ai }}<p class="source">{{ T "aiNote" }}</p>{{ end }}

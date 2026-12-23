@@ -2,12 +2,10 @@
 <article class="prose">
   <h1 class="page-title">{{ .Title }}</h1>
   <p class="meta">
-    <time>{{ .Date.Format "January 2, 2006" }}</time>
-    {{ with .Params.time }} · ⏱ {{ . }}{{ end }}
-    {{ with .Params.serves }} · 🍽 serves {{ . }}{{ end }}
-    · {{ .ReadingTime }} min read
+    {{ partial "date.html" . }}
+    · {{ T "minRead" .ReadingTime }}
   </p>
-  {{ with index (.Resources.ByType "image") 0 }}{{ $t := .Resize "1200x q82" }}<img class="cover" src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="{{ $.Title }}">{{ end }}
+  {{ with partial "cover.html" . }}{{ $t := .Resize "1200x q82" }}<img class="cover" src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="{{ $.Title }}">{{ end }}
   {{ .Content }}
 </article>
 {{ end }}
