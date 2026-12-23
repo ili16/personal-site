@@ -1,6 +1,6 @@
-<a class="card" href="{{ .RelPermalink }}">
-  {{ with index (.Resources.ByType "image") 0 }}{{ $t := .Fill "640x400 q80" }}<img class="thumb" src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy">{{ end }}
-  <time>{{ .Date.Format "Jan 2, 2006" }}</time>
+<a class="card" href="{{ .RelPermalink }}"{{ if ne .Language.Lang site.Language.Lang }} hreflang="{{ .Language.Locale }}"{{ end }}>
+  {{ with partial "cover.html" . }}{{ $t := .Fill "640x400 q80" }}<img class="thumb" src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy">{{ end }}
+  {{ partial "date.html" . }}{{ if ne .Language.Lang site.Language.Lang }} <span class="meta">({{ T "onlyIn" (dict "Lang" .Language.Label) }})</span>{{ end }}
   <h3>{{ .Title }}</h3>
-  {{ with .Description }}<p>{{ . }}</p>{{ else }}<p>{{ .Summary | plainify | truncate 140 }}</p>{{ end }}
+  {{ with .Description }}<p>{{ . }}</p>{{ else }}{{ with .Summary | plainify | truncate 140 }}<p>{{ . }}</p>{{ end }}{{ end }}
 </a>

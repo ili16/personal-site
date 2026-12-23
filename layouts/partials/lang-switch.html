@@ -1,0 +1,15 @@
+{{- /* Links to this page in the other language, or to that language's closest section if it isn't translated. */ -}}
+{{ $page := . }}
+<div class="lang">
+  {{ range hugo.Sites }}
+    {{ $lang := .Language }}
+    {{ if eq $lang.Lang $page.Language.Lang }}
+      <span aria-current="true">{{ upper $lang.Lang }}</span>
+    {{ else }}
+      {{ $target := .Home }}
+      {{ with .GetPage (printf "/%s" $page.Section) }}{{ $target = . }}{{ end }}
+      {{ range $page.Translations }}{{ if eq .Language.Lang $lang.Lang }}{{ $target = . }}{{ end }}{{ end }}
+      <a href="{{ $target.RelPermalink }}" lang="{{ $lang.Locale }}" hreflang="{{ $lang.Locale }}" title="{{ $lang.Label }}">{{ upper $lang.Lang }}</a>
+    {{ end }}
+  {{ end }}
+</div>

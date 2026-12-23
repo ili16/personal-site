@@ -1,25 +1,44 @@
 baseURL = "https://ili16.de/"
-locale = "en"
 title = "Ilija"
 disableKinds = ["taxonomy"]
 enableRobotsTXT = true
+defaultContentLanguage = "en"
+
+# English lives at /, German at /de/
+[languages.en]
+  locale = "en"
+  label = "English"
+  weight = 1
+  [languages.en.params]
+    tagline = "thoughts, links & recipes"
+    intro = "Hey, I'm Ilija. This is my corner of the internet."
+
+[languages.de]
+  locale = "de"
+  label = "Deutsch"
+  weight = 2
+  [languages.de.params]
+    tagline = "Gedanken, Links & Rezepte"
+    intro = "Hey, ich bin Ilija. Das ist meine Ecke im Internet."
 
 [params]
-  tagline = "thoughts, links & recipes"
-  intro = "Hey, I'm Ilija. This is my corner of the internet."
+  # order of the groups on the recipes page; names are in i18n/
+  recipeCategories = ["mains", "fast-food", "pizza", "bread", "sides", "sweet"]
 
+# menu names come from i18n/ through the identifier
 [[menus.main]]
-  name = "thoughts"
+  identifier = "thoughts"
   pageRef = "/thoughts"
   weight = 1
 [[menus.main]]
-  name = "recipes"
+  identifier = "recipes"
   pageRef = "/recipes"
   weight = 2
 [[menus.main]]
-  name = "links"
+  identifier = "links"
   pageRef = "/links"
   weight = 3
 
 [markup.goldmark.renderer]
   unsafe = true
+

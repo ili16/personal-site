@@ -1,6 +1,11 @@
+# note can be one text for both languages, or one per language (en / de)
 - title: Hugo
   url: https://gohugo.io
-  note: the thing this site is built with
+  note:
+    en: the thing this site is built with
+    de: damit ist diese Seite gebaut
 - title: Example link
   url: https://example.com
-  note: replace me in data/links.yaml
+  note:
+    en: replace me in data/links.yaml
+    de: ersetze mich in data/links.yaml
