@@ -24,3 +24,8 @@ cat-bread: Bread
 cat-sides: Sides
 cat-sweet: Sweet
 cat-other: More
+search: "Search"
+searchHint: "Search recipes and posts"
+searchNone: "Nothing found. Try a shorter word or an ingredient."
+searchError: "The search couldn't load. Check your connection and try again."
+close: "Close"

@@ -14,8 +14,8 @@
     <ul>
       {{ range sort . "Title" }}
       <li><a href="{{ .RelPermalink }}"{{ if ne .Language.Lang site.Language.Lang }} hreflang="{{ .Language.Locale }}"{{ end }}>
-        <span><b>{{ .Title }}</b>{{ with .Params.yields }}<small>{{ . }}</small>{{ end }}</span>
-        {{ with partial "cover.html" . }}{{ $t := .Fill "160x160 q80" }}<img src="{{ $t.RelPermalink }}" width="64" height="64" alt="" loading="lazy">{{ end }}
+        <span>{{ .Title }}</span>
+        {{ with partial "cover.html" . }}{{ $t := .Fill "88x88 q80" }}<img src="{{ $t.RelPermalink }}" width="44" height="44" alt="" loading="lazy">{{ end }}
       </a></li>
       {{ end }}
     </ul>

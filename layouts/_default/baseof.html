@@ -31,13 +31,25 @@
     </nav>
     <div class="tools">
       {{ partial "lang-switch.html" . }}
-      <button class="theme" type="button" data-theme-toggle aria-label="{{ T "switchTheme" }}" title="{{ T "switchTheme" }}">
+      <button class="tool" type="button" data-search-open aria-label="{{ T "search" }}" title="{{ T "search" }}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      </button>
+      <button class="tool theme" type="button" data-theme-toggle aria-label="{{ T "switchTheme" }}" title="{{ T "switchTheme" }}">
         <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
         <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg>
       </button>
     </div>
   </header>
   <main id="main">{{ block "main" . }}{{ end }}</main>
+  {{ $index := partialCached "search-index.html" . site.Language.Lang }}
+  <dialog class="search" data-index="{{ $index.RelPermalink }}" data-none="{{ T "searchNone" }}" data-error="{{ T "searchError" }}" aria-label="{{ T "search" }}">
+    <form method="dialog">
+      <input type="search" placeholder="{{ T "searchHint" }}" aria-label="{{ T "search" }}" autocomplete="off" spellcheck="false">
+      <button type="submit" formnovalidate>{{ T "close" }}</button>
+    </form>
+    <p class="search-status" role="status"></p>
+    <ul></ul>
+  </dialog>
   <footer>© {{ now.Year }} · {{ T "builtWith" }} · <a href="#top" onclick="scrollTo({top:0,behavior:'smooth'});return false">{{ T "backToTop" }}</a></footer>
 </body>
 </html>
