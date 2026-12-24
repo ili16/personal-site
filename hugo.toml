@@ -10,14 +10,14 @@ defaultContentLanguage = "en"
   label = "English"
   weight = 1
   [languages.en.params]
-    headline = "Ilija. Platform engineering lead and home cook."
+    headline = "Platform engineering lead and home cook."
 
 [languages.de]
   locale = "de"
   label = "Deutsch"
   weight = 2
   [languages.de.params]
-    headline = "Ilija. Platform-Engineering-Lead und Hobbykoch."
+    headline = "Platform-Engineering-Lead und Hobbykoch."
 
 [params]
   # order of the groups on the recipes page; names are in i18n/
