@@ -32,10 +32,6 @@ defaultContentLanguage = "en"
   identifier = "recipes"
   pageRef = "/recipes"
   weight = 2
-[[menus.main]]
-  identifier = "links"
-  pageRef = "/links"
-  weight = 3
 
 [markup.goldmark.renderer]
   unsafe = true
