@@ -1,10 +1,8 @@
 ---
 description: Ilija, Tech Lead und Manager für DevOps, Plattform und Cloud. Hobbykoch und Leser.
 ---
-Ich arbeite als Tech Lead und Manager im Bereich DevOps, Plattform und Cloud.
+Ich arbeite als Tech Lead und Manager im Bereich DevOps, Plattform und Cloud. Am meisten interessiert mich dabei die menschliche Seite, deshalb lese ich viel über Arbeitspsychologie und darüber, was Teams und Organisationen gut zusammenarbeiten lässt.
 
-Ich koche gern und stelle hier eigene Rezepte und nachgekochte Gerichte ein. Ich war auch bei der Küchenschlacht im Fernsehen und habe es ins Finale meiner ersten Woche geschafft, wo ich leider ausgeschieden bin.
-
-Außerdem begeistert mich Arbeitspsychologie, und ich lese gern darüber, wie Teams und Organisationen gut zusammenarbeiten.
+Nach der Arbeit findet man mich in der Küche. Hier stelle ich eigene Rezepte ein und Gerichte, die ich unbedingt nachkochen wollte. Mit meiner Küche war ich sogar im Fernsehen bei der Küchenschlacht, wo ich es ins Finale meiner ersten Woche geschafft habe, bevor ich ausgeschieden bin.
 
 [LinkedIn](https://www.linkedin.com/in/ilija-kovacevic-580a54151) · [GitHub](https://github.com/ili16)
