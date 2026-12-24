@@ -4,7 +4,22 @@ Hugo site, deployed to GitHub Pages on every push to `main`. Preview locally wit
 
 ## Languages
 
-English lives at `/`, German at `/de/`. Each page is a pair of files: `name.en.md` and `name.de.md`. A page that exists in only one language still shows up in both lists, marked with its language. Interface words are in `i18n/`.
+English lives at `/`, German at `/de/`. Each page is a pair of files: `name.en.md` and `name.de.md`. A page that exists in only one language still shows up in both lists and in both searches, marked with its language. Interface words are in `i18n/`.
+
+Recipes are written in both languages. Thoughts are written in English only.
+
+## Adding a post
+
+Add `content/thoughts/my-post.en.md`, with no German file. The German side links to the English post.
+
+```yaml
+---
+title: My post
+date: 2026-01-31
+description: One line for the list.   # optional
+---
+Text in Markdown.
+```
 
 ## Adding a recipe
 

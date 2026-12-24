@@ -8,6 +8,8 @@ minRead: "{{ .Count }} min read"
 builtWith: built with Hugo
 backToTop: back to top ↑
 onlyIn: in {{ .Lang }}
+lang-en: English
+lang-de: German
 notFound: This page doesn't exist
 notFoundText: The address may be mistyped, or the page has moved.
 goHome: Go to the start page
