@@ -8,6 +8,8 @@ minRead: "{{ .Count }} Min. Lesezeit"
 builtWith: gebaut mit Hugo
 backToTop: nach oben ↑
 onlyIn: auf {{ .Lang }}
+lang-en: Englisch
+lang-de: Deutsch
 notFound: Diese Seite gibt es nicht
 notFoundText: Vielleicht ist die Adresse vertippt oder die Seite ist umgezogen.
 goHome: Zur Startseite

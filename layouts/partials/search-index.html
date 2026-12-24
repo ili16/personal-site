@@ -14,6 +14,7 @@
       {{ range .Params.notes }}{{ $lines = $lines | append . }}{{ end }}
       {{ $kind := T $section }}
       {{ with .Params.category }}{{ $kind = T (printf "cat-%s" .) }}{{ end }}
+      {{ if ne .Language.Lang site.Language.Lang }}{{ $kind = printf "%s · %s" $kind (T "onlyIn" (dict "Lang" (T (printf "lang-%s" .Language.Lang)))) }}{{ end }}
       {{ $entries = $entries | append (dict
         "title" .Title
         "url" .RelPermalink
