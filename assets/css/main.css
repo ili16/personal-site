@@ -60,7 +60,10 @@ header.top nav{margin-left:auto}
 :root[data-theme=dark] .theme .sun{display:block}:root[data-theme=dark] .theme .moon{display:none}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .theme .sun{display:block}:root:not([data-theme=light]) .theme .moon{display:none}}
 /* recipe index: a big coloured category next to a quiet list of names */
-.shelf{display:grid;grid-template-columns:210px 1fr;gap:0 32px;padding:26px 0;border-top:2px solid var(--line)}
+.jump{flex-wrap:wrap;gap:8px;margin:1.2rem 0 1.6rem}
+.jump a{display:flex;align-items:center;min-height:40px;padding:6px 14px;color:var(--fg);background:var(--card);box-shadow:0 0 0 1px var(--line)}
+.jump a:hover{box-shadow:0 0 0 1px var(--c)}
+.shelf{scroll-margin-top:12px;display:grid;grid-template-columns:210px 1fr;gap:0 32px;padding:26px 0;border-top:2px solid var(--line)}
 .shelf h2{position:sticky;top:20px;align-self:start;margin:0;font-size:1.9rem;font-weight:800;line-height:1.15;letter-spacing:-.03em;color:var(--c)}
 .shelf ul{list-style:none;margin:0;padding:0;columns:2;column-gap:32px}
 .shelf li{break-inside:avoid}
@@ -127,7 +130,7 @@ header.top nav{margin-left:auto}
   @page{margin:14mm}
   :root,:root[data-theme]{color-scheme:light;--bg:#fff;--fg:#000;--mute:#444;--card:#fff;--line:#bbb;--c:#000;--b:#000}
   body{background:none}body::before{content:none}
-  .glow,.skip,header.top,footer,.card-cover,.photos,.card-actions,.recipe-card input{display:none!important}
+  .glow,.skip,header.top,footer,.jump,.card-cover,.photos,.card-actions,.recipe-card input{display:none!important}
   main{max-width:none;padding:0}
   .recipe .page-title{margin:0;font-size:20pt}.facts{margin:4pt 0 10pt}
   .recipe-card{display:block;border:0;box-shadow:none;font-size:10pt;line-height:1.4}

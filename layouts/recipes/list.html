@@ -3,16 +3,22 @@
 {{ with .Content }}<div class="prose lead">{{ . }}</div>{{ end }}
 {{ $pages := partial "pages.html" . }}
 {{ $cats := site.Params.recipeCategories }}
+{{ $shelves := slice }}
 {{ range $cat := $cats | append "other" }}
   {{ $group := slice }}
   {{ range $pages }}
     {{ if or (eq .Params.category $cat) (and (eq $cat "other") (not (in $cats .Params.category))) }}{{ $group = $group | append . }}{{ end }}
   {{ end }}
-  {{ with $group }}
-  <section class="shelf">
-    <h2>{{ T (printf "cat-%s" $cat) }}</h2>
+  {{ with $group }}{{ $shelves = $shelves | append (dict "id" (printf "cat-%s" $cat) "pages" .) }}{{ end }}
+{{ end }}
+<nav class="jump" aria-label="{{ T "categories" }}">
+  {{ range $shelves }}<a href="#{{ .id }}">{{ T .id }}</a>{{ end }}
+</nav>
+{{ range $shelves }}
+  <section class="shelf" id="{{ .id }}">
+    <h2>{{ T .id }}</h2>
     <ul>
-      {{ range sort . "Title" }}
+      {{ range sort .pages "Title" }}
       <li><a href="{{ .RelPermalink }}"{{ if ne .Language.Lang site.Language.Lang }} hreflang="{{ .Language.Locale }}"{{ end }}>
         <span>{{ .Title }}</span>
         {{ with partial "cover.html" . }}{{ $t := .Fill "88x88 q80" }}<img src="{{ $t.RelPermalink }}" width="44" height="44" alt="" loading="lazy">{{ end }}
@@ -20,6 +26,5 @@
       {{ end }}
     </ul>
   </section>
-  {{ end }}
 {{ end }}
 {{ end }}
