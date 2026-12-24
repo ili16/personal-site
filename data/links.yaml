@@ -1,11 +1,16 @@
 # note can be one text for both languages, or one per language (en / de)
+- title: LinkedIn
+  url: https://www.linkedin.com/in/ilija-kovacevic-580a54151
+  note:
+    en: my work profile
+    de: mein berufliches Profil
+- title: GitHub
+  url: https://github.com/ili16
+  note:
+    en: my code
+    de: mein Code
 - title: Hugo
   url: https://gohugo.io
   note:
     en: the thing this site is built with
     de: damit ist diese Seite gebaut
-- title: Example link
-  url: https://example.com
-  note:
-    en: replace me in data/links.yaml
-    de: ersetze mich in data/links.yaml
