@@ -1,9 +1,0 @@
-{{ define "main" }}
-<h1 class="page-title">{{ .Title }}</h1>
-<div class="prose lead">{{ .Content }}</div>
-<ul class="links">
-{{ range hugo.Data.links }}
-  <li><a href="{{ .url }}" target="_blank" rel="noopener"><b>{{ .title }}</b>{{ $note := .note }}{{ if reflect.IsMap $note }}{{ $note = index $note site.Language.Lang }}{{ end }}<span>{{ $note }}</span><em>{{ .url | replaceRE "^https?://(www\\.)?" "" | truncate 40 }}</em></a></li>
-{{ end }}
-</ul>
-{{ end }}

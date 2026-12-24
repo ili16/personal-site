@@ -1,11 +1,10 @@
 thoughts: gedanken
 recipes: rezepte
-links: links
 about: über mich
 skip: Zum Inhalt springen
 switchTheme: Zwischen hell und dunkel wechseln
 minRead: "{{ .Count }} Min. Lesezeit"
-builtWith: gebaut mit Hugo
+builtWith: gebaut mit
 backToTop: nach oben ↑
 onlyIn: auf {{ .Lang }}
 lang-en: Englisch
