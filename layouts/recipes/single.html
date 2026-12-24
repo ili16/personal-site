@@ -6,7 +6,7 @@
   {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
 
   <div class="recipe-card">
-    {{ with partial "cover.html" . }}{{ $t := .Fill "1760x800 q82" }}<img class="card-cover" src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="{{ $.Title }}">{{ end }}
+    {{ with partial "cover.html" . }}{{ $t := .Fill (printf "%s q82" (default "1760x800" $.Params.coverSize)) }}<img class="card-cover" src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="{{ $.Title }}">{{ end }}
     <div class="card-ingredients">
       <h2>{{ T "ingredients" }}</h2>
       {{ partial "ingredients.html" . }}

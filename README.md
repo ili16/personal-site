@@ -50,7 +50,7 @@ source: { title: Original recipe, url: https://example.com }  # optional
 Optional introduction in Markdown, shown above the card.
 ```
 
-- `cover.jpg` is the main photo.
+- `cover.jpg` is the main photo. The card shows a wide strip from its middle; add `coverSize: 1536x872` (width x height) for a taller crop.
 - Phone photos can contain the place they were taken. Remove it before committing, for example with `exiftool -all= -tagsfromfile @ -Orientation photo.jpg`.
 
 ## Search
