@@ -3,4 +3,6 @@ description: Ilija, tech lead and manager in DevOps, platform and cloud. Home co
 ---
 I work as a tech lead and manager in DevOps, platforms and cloud.
 
-Away from work I'm a home cook. I also read a lot, especially books about organisations and team topologies in software.
+I'm a home cook and like to post my own recipes and my takes on dishes I want to recreate. I was also on the German TV cooking show Die Küchenschlacht, where I made it to the final of my first week and sadly lost there.
+
+I'm also a big fan of workplace psychology. I read a lot about what high-performing teams need, such as psychological safety and clear goals, as described in Google's research on teams.

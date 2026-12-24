@@ -3,4 +3,6 @@ description: Ilija, Tech Lead und Manager für DevOps, Plattform und Cloud. Hobb
 ---
 Ich arbeite als Tech Lead und Manager im Bereich DevOps, Plattform und Cloud.
 
-Privat koche ich gern. Außerdem lese ich viel, vor allem Bücher über Organisationen und Team Topologies in der Softwarewelt.
+Ich koche gern und stelle hier eigene Rezepte und nachgekochte Gerichte ein. Ich war auch bei der Küchenschlacht im Fernsehen und habe es ins Finale meiner ersten Woche geschafft, wo ich leider ausgeschieden bin.
+
+Außerdem begeistert mich Arbeitspsychologie. Ich lese viel darüber, was leistungsstarke Teams brauchen, etwa psychologische Sicherheit und klare Ziele, wie sie Googles Teamforschung beschreibt.
